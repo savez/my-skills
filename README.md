@@ -11,6 +11,8 @@ Copia una cartella, e il tuo agente impara un mestiere nuovo.
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-compatible-D97757?logo=anthropic&logoColor=white)](#claude-code)
 [![Hermes Agent](https://img.shields.io/badge/Hermes%20Agent-compatible-6E56CF)](#hermes-agent)
 [![Python](https://img.shields.io/badge/Python-stdlib%20only-3776AB?logo=python&logoColor=white)](skills/linkedin-formatter/scripts/linkedin_format.py)
+[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/savez)
+[![Offrimi una birra](https://img.shields.io/badge/Offrimi%20una%20birra-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/goeokwihgz)
 
 [Catalogo](#-catalogo) · [Installazione](#-installazione) · [Struttura](#-struttura) · [Contribuire](#-contribuire)
 
